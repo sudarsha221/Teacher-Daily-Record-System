@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Teacher Daily Report System"
+version = "1.0.0"
+id = "artifacts/teacher-report"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23933
+
+[services.development]
+run = "pnpm --filter @workspace/teacher-report run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/teacher-report", "run", "build" ]
+publicDir = "artifacts/teacher-report/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23933"
+BASE_PATH = "/"
