@@ -1,0 +1,188 @@
+# Update the Print Dashboard Layout (Do NOT Change Existing Functionality)
+
+You are a senior React + TypeScript + Supabase developer.
+
+Do NOT rebuild the project.
+
+Modify only the **Print Dashboard** page.
+
+The data source must remain the existing Supabase database.
+
+The Print Dashboard must display the same data entered in the Add Report page.
+
+---
+
+## Page Size
+
+The print page must be optimized for **A4 Portrait**.
+
+Requirements:
+
+* A4 Size (210mm × 297mm)
+* Professional print layout
+* Black & White printer friendly
+* No unnecessary colors
+* No page overflow
+* No content cut off
+* Proper page margins
+* Print exactly on one A4 sheet whenever possible
+* Support Chrome, Edge, Firefox and Safari printing
+
+Use proper CSS:
+
+```css
+@page {
+    size: A4 portrait;
+    margin: 10mm;
+}
+
+@media print {
+
+    body {
+        margin:0;
+        padding:0;
+    }
+
+    .print-page{
+        width:190mm;
+        min-height:277mm;
+        margin:auto;
+        page-break-after:auto;
+    }
+
+    table{
+        page-break-inside:auto;
+    }
+
+    tr{
+        page-break-inside:avoid;
+    }
+
+}
+```
+
+---
+
+# Top Header
+
+Center Align
+
+**1st PUC**
+
+**ಪಠ್ಯ ಯೋಜನೆ**
+
+**Curriculum Plan**
+
+**2nd PUC**
+
+---
+
+# Information Section (NOT Table)
+
+Display the following information as label : value format.
+
+Academic Year : {Academic Year}
+
+ಕಾಲೇಜಿನ ಹೆಸರು / College Name : {College Name}
+
+ಉಪನ್ಯಾಸಕರ ಹೆಸರು / Lecturer Name : {Lecturer Name}
+
+Do NOT display these fields inside a table.
+
+Use a clean professional layout.
+
+---
+
+# Main Table
+
+The table must have the following columns in this exact order.
+
+| Sl No | Date / ದಿನಾಂಕ | Month / ತಿಂಗಳು | Class Hour / ಕ್ಲಾಸ್ ಗಂಟೆ | Subject / ವಿಷಯ | Completed Lesson (Chapter / Topic) | Completed? (Yes / No) | Reason for Incomplete Lesson | Signature |
+| ----- | ------------- | -------------- | ------------------------ | -------------- | ---------------------------------- | --------------------- | ---------------------------- | --------- |
+
+Example Row
+
+|1|01/06/2026|June|1|Physics|Motion in One Dimension|Yes|—|Signature|
+
+---
+
+# Table Requirements
+
+* Professional borders
+* Equal spacing
+* Header text centered
+* Data vertically aligned
+* Auto-wrap long lesson names
+* Maintain proper row height
+* Signature column left blank for handwritten signature after printing
+* Continue rows automatically from database
+* No dummy data
+* Read data directly from Supabase
+
+---
+
+# Data Mapping
+
+Map every column from the existing Add Report fields.
+
+Do NOT rename database columns.
+
+Do NOT duplicate fields.
+
+Do NOT create new tables.
+
+Use only existing database values.
+
+---
+
+# Responsive Requirements
+
+Desktop
+
+Laptop
+
+Tablet
+
+Android
+
+iPhone
+
+Mac
+
+Windows
+
+Linux
+
+Print Preview
+
+PDF Export
+
+---
+
+# Print Requirements
+
+When the user clicks **Print**:
+
+* Open clean print preview
+* Hide navigation
+* Hide buttons
+* Hide sidebar
+* Hide search box
+* Hide filters
+* Print only the report
+* Fit perfectly on A4 paper
+* Maintain borders and spacing
+* Ensure professional formatting
+
+---
+
+# Final Validation
+
+Before completing:
+
+* Verify all Add Report data appears in the Print Dashboard.
+* Verify the page prints correctly on A4.
+* Verify no data is cropped.
+* Verify bilingual (Kannada + English) text displays correctly.
+* Verify the layout is clean, aligned, and production-ready.
+* Do not change any existing application functionality outside the Print Dashboard.
