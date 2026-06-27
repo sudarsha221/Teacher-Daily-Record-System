@@ -1,0 +1,174 @@
+Act as a senior full-stack developer. You are working inside my Replit project. First analyze my complete existing codebase (HTML, CSS, JavaScript, Supabase connection, database queries) before making changes.
+
+My application is a Teacher Daily Record Management System.
+
+I need you to directly fix the code and make the application fully working.
+
+Problems to fix:
+
+========================
+
+1. PRINT PAGE SHOWING BLANK
+   ========================
+
+Current issue:
+When I click the Print button, the print preview opens but the page is blank.
+
+Fix the print system completely.
+
+Requirements:
+
+* Print should show all record details.
+* Do not create an empty print window.
+* Print the actual data from the database.
+
+Print should include:
+
+* Teacher name
+* Lecture name
+* Date
+* Subject
+* Class details
+* Class timing
+* Description/record details
+* All saved information
+
+Create a proper print CSS layout.
+It must work on:
+
+* Chrome desktop
+* Mobile browser printing
+
+========================
+2. AUTO FILL USER DETAILS
+=========================
+
+When a teacher registers/logs in:
+
+Registration details:
+
+* Teacher name
+* Lecture name
+* Email
+
+After login:
+
+Automatically fetch user profile from Supabase.
+
+In "Add Record" page:
+
+* Teacher name should automatically appear.
+* Lecture name should automatically appear.
+* User should not enter the name manually every time.
+
+Use Supabase authentication user ID relation properly.
+
+========================
+3. CHANGE HOURS STUDIED TO CLASS TIMING
+=======================================
+
+Remove the "Hours Studied" field.
+
+Replace it with:
+
+Class Timing
+
+Example:
+
+10:00 AM to 11:00 AM
+
+or
+
+10:00 AM - 11:00 AM
+
+Store this value in Supabase.
+
+Display it everywhere:
+
+* Add record page
+* Dashboard
+* Records list
+* Edit record page
+* Print page
+
+========================
+4. FIX EDIT RECORD FUNCTION
+===========================
+
+Current problem:
+
+When editing a record:
+Old content remains.
+When I type new data, it combines with old data.
+
+Fix this.
+
+Expected behavior:
+
+Click Edit:
+
+* Load existing record data into form.
+* User can remove old text completely.
+* User can type new content.
+* Save should replace old database values.
+* Update only the edited record.
+
+Do not append old values.
+
+========================
+5. CHECK SUPABASE CONNECTION
+============================
+
+Analyze my Supabase setup:
+
+Check:
+
+* Supabase client initialization
+* Authentication
+* Database tables
+* Insert queries
+* Select queries
+* Update queries
+
+Fix:
+"Supabase client is not available"
+and any connection errors.
+
+Make sure environment variables/configuration are correct in Replit.
+
+========================
+6. IMPROVE RESPONSIVE DESIGN
+============================
+
+Make the app work correctly on:
+
+* Desktop
+* Laptop
+* Android phones
+* iPhone
+
+Fix:
+
+* Forms
+* Tables
+* Buttons
+* Navigation
+* Print layout
+
+========================
+7. DEVELOPMENT RULES
+====================
+
+Do not rewrite the whole project unnecessarily.
+
+Keep my existing UI/design.
+
+Modify only required files.
+
+After fixing:
+
+1. Tell me which files you changed.
+2. Explain what was fixed.
+3. Make sure the app runs without console errors.
+
+Do the changes directly in my Replit project.
